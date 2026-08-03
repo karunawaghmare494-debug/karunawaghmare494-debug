@@ -1,16 +1,22 @@
-## Hi there 👋
 
-<!--
-**karunawaghmare494-debug/karunawaghmare494-debug** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi 👋, I'm Karuna Waghmare
 
-Here are some ideas to get you started:
+## 👩‍💻 About Me
+- 🌱 Learning Java, AI & Machine Learning
+- 💻 Building real-world projects with Java & Python
+- 🎯 Aspiring Software Engineer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Skills
+- Java
+- Python
+- HTML
+- CSS
+- MySQL
+
+## 📂 Projects
+- Password Generator
+- Login Page
+- Lung Cancer Detection System
+
+## 📫 Contact
+📧 karunawaghmare494@gmail.com
