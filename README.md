@@ -1,22 +1,24 @@
+# Hi, I'm Karuna 👋
 
-# Hi 👋, I'm Karuna Waghmare
+### Aspiring Software Developer | AI Enthusiast
 
-## 👩‍💻 About Me
-- 🌱 Learning Java, AI & Machine Learning
-- 💻 Building real-world projects with Java & Python
-- 🎯 Aspiring Software Engineer
+## About Me
+- Learning Python and Java
+- Exploring Artificial Intelligence
+- Interested in Software Development
+- Building my coding skills every day
 
-## 🛠 Skills
-- Java
-- Python
-- HTML
-- CSS
-- MySQL
+## Skills
+- Java – Learning
+- Python – Learning
+- HTML & CSS – Learning
+- MySQL – Learning
 
-## 📂 Projects
-- Password Generator
-- Login Page
-- Lung Cancer Detection System
+## Current Goals
+- Learn Python
+- Build AI Projects
+- Improve Problem Solving
+- Become a Software Developer
 
-## 📫 Contact
-📧 karunawaghmare494@gmail.com
+## My Journey
+Learning | Building | Growing 🚀
