@@ -21,4 +21,4 @@
 - Become a Software Developer
 
 ## My Journey
-Learning | Building | Growing 🚀
+Learning | Bu
